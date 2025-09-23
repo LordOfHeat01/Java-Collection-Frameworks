@@ -5,15 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3843068e-6306-49bd-9254-79a96f283f79" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Java Collections Framework.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HashQ1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HashQ2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HashcodeandEquals.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Hashcollision.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Hashmap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,7 +38,7 @@
     "Application.Hashmap.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "Merging feature/Tapendra",
+    "git-widget-placeholder": "feature/Tapendra",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/COMPUTER SCIENCE ENGINEERING/Java Collections Framework"
   }
