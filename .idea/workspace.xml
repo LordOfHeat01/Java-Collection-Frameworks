@@ -4,8 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3843068e-6306-49bd-9254-79a96f283f79" name="Changes" comment="">
+    <list default="true" id="3843068e-6306-49bd-9254-79a96f283f79" name="Changes" comment="Question 2 added">
+      <change afterPath="$PROJECT_DIR$/src/main/java/OOPS/Cline.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HashQ1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/HashQ1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HashQ2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/HashQ2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HashcodeandEquals.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/HashcodeandEquals.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Hashcollision.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Hashcollision.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Hashmap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Hashmap.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +29,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -32,6 +42,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Cline.executor": "Run",
     "Application.HII.executor": "Run",
     "Application.HashcodeandEquals.executor": "Run",
     "Application.Hashcollision.executor": "Run",
@@ -43,7 +54,21 @@
     "last_opened_file_path": "D:/COMPUTER SCIENCE ENGINEERING/Java Collections Framework"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.HashcodeandEquals">
+  <component name="RunManager" selected="Application.Cline">
+    <configuration name="Cline" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="OOPS.Cline" />
+      <module name="JavaCollectionFrameworks" />
+      <option name="PROGRAM_PARAMETERS" value="3 3 1 2 3 2 4 5 4 7 8 9 10" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="OOPS.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="HashcodeandEquals" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="HashcodeandEquals" />
       <module name="Java Collections Framework" />
@@ -58,8 +83,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Application.Cline" />
+      <item itemvalue="Application.HashcodeandEquals" />
+      <item itemvalue="Application.Hashmap" />
+    </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Cline" />
         <item itemvalue="Application.HashcodeandEquals" />
         <item itemvalue="Application.Hashmap" />
       </list>
@@ -74,10 +105,20 @@
       <option name="presentableId" value="Default" />
       <updated>1753623877104</updated>
     </task>
+    <task id="LOCAL-00001" summary="Question 2 added">
+      <option name="closed" value="true" />
+      <created>1758636535600</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758636535600</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Inital commit from Heat Branch" />
-    <option name="LAST_COMMIT_MESSAGE" value="Inital commit from Heat Branch" />
+    <MESSAGE value="Question 2 added" />
+    <option name="LAST_COMMIT_MESSAGE" value="Question 2 added" />
   </component>
 </project>
